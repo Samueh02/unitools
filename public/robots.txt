@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plataforma-universitariainteligente.com/sitemap.xml
